@@ -1,0 +1,10 @@
+gradio
+sentence-transformers
+faiss-cpu
+PyPDF2
+beautifulsoup4
+requests
+numpy
+tqdm
+pypdf
+nltk
